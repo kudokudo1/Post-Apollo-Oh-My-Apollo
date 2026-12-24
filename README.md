@@ -42,11 +42,9 @@ The initial baseline preserves:
 - `.zshenv`
 - `.p10k.zsh`
 
-The `.p10k.zsh` file in this repository is an exact snapshot of the live:
+The `.p10k.zsh` file in this repository is the recovered Qubes prompt configuration from July 31, 2026, with subsequent operator adjustments preserved byte-for-byte. The earlier Fedora rainbow baseline is retained in [ARCHIVE/prompts](./ARCHIVE/prompts/).
 
-    ~/.p10k.zsh
-
-The live shell still sources the home-directory copy at this baseline.
+The live shell still sources the home-directory copy at `~/.p10k.zsh`; changing the repository does not automatically replace that copy.
 
 A later cleanup may move Powerlevel10k configuration fully under `$ZDOTDIR`
 so the repository itself becomes the single live source.

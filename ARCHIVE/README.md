@@ -16,7 +16,7 @@ This room provides the semantic **ARCHIVE** view while preserving Zsh's live con
 
 ### ࣪⋅˚🕮‧₊˚ CONTENTS // CURRENT
 
-- superseded shell configuration when deliberately preserved
+- [Prompt configurations](./prompts/) — deliberately preserved shell appearance baselines
 
 ## 🧭 MAP // WHERE TO GO NEXT
 
