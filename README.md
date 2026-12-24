@@ -42,7 +42,7 @@ The initial baseline preserves:
 - `.zshenv`
 - `.p10k.zsh`
 
-The `.p10k.zsh` file in this repository is the recovered Qubes prompt configuration from July 31, 2026, with subsequent operator adjustments preserved byte-for-byte. The earlier Fedora rainbow baseline is retained in [ARCHIVE/prompts](./ARCHIVE/prompts/).
+The `.p10k.zsh` file in this repository is the recovered Qubes prompt configuration from July 31, 2026, with its original appearance preserved and a subtle dotted ruler added above each prompt. The exact recovered original is archived. The earlier Fedora rainbow baseline is retained in [ARCHIVE/prompts](./ARCHIVE/prompts/).
 
 The live shell still sources the home-directory copy at `~/.p10k.zsh`; changing the repository does not automatically replace that copy.
 
